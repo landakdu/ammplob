@@ -1,4 +1,4 @@
-function all() {location.replace("https://mampirduluw.pages.dev/");}
+function all() {location.replace("https://google.com/");}
 function linknama() {location.replace("https://mampirduluw.pages.dev/");}
 function linkgoogle() {location.replace("https://google.com/");}
 
